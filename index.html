@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>سياسة الخصوصية · المستكشف</title>
+<meta name="description" content="سياسة الخصوصية لتطبيق المستكشف">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+  /* Layout: one readable column, Arabic first, an English copy for store reviewers below. */
+  :root {
+    --bg: #fbf8ef;
+    --surface: #ffffff;
+    --fg: #1d2a24;
+    --muted: #5b6a62;
+    --accent: #1f6f5c;
+    --line: #e4ddc9;
+    --sun: #f2b33d;
+    --font-ar: "Tajawal", "Geeza Pro", "Noto Sans Arabic", system-ui, sans-serif;
+    --font-en: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #131b18; --surface: #1b2521; --fg: #e9efe9; --muted: #a3b2aa;
+      --accent: #7fd1b8; --line: #2c3a34; --sun: #f2b33d; color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-ar);
+    font-size: 17px;
+    line-height: 1.85;
+    padding-block: 40px 64px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  main { max-width: 42rem; margin: 0 auto; display: grid; gap: 28px; }
+
+  header { display: grid; gap: 6px; padding-bottom: 20px; border-bottom: 2px solid var(--line); }
+  .app { display: flex; align-items: center; gap: 12px; color: var(--accent); font-weight: 800; font-size: 15px; }
+  .mark {
+    width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center;
+    background: var(--sun); color: #173c32; font-weight: 800; font-size: 22px; flex: none;
+  }
+  h1 { margin: 0; font-size: clamp(28px, 6vw, 38px); line-height: 1.3; font-weight: 800; text-wrap: balance; }
+  .date { color: var(--muted); font-size: 15px; }
+
+  .summary {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    padding: 18px 20px; display: grid; gap: 8px;
+  }
+  .summary h2 { margin: 0; font-size: 18px; }
+  .summary ul { margin: 0; padding-inline-start: 22px; display: grid; gap: 4px; }
+
+  section { display: grid; gap: 8px; }
+  h2 { margin: 0; font-size: 21px; font-weight: 800; color: var(--accent); text-wrap: balance; }
+  p, ul { margin: 0; }
+  ul { padding-inline-start: 22px; display: grid; gap: 6px; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+  .contact {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px;
+  }
+  .email { font-family: var(--font-en); font-weight: 600; direction: ltr; user-select: all; overflow-wrap: anywhere; }
+
+  .en { direction: ltr; text-align: left; font-family: var(--font-en); font-size: 16px; line-height: 1.7;
+        border-top: 2px solid var(--line); padding-top: 28px; display: grid; gap: 22px; }
+  .en h2 { font-size: 19px; }
+  .en h1 { font-size: 26px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="app"><span class="mark" aria-hidden="true">؟</span>المستكشف</div>
+    <h1>سياسة الخصوصية</h1>
+    <div class="date">آخر تحديث: ١٨ نوفمبر ٢٠٢٦</div>
+  </header>
+
+  <div class="summary">
+    <h2>باختصار</h2>
+    <ul>
+      <li>لعبة للعائلة ولكل الأعمار، ونعامل كل اللاعبين كأنهم أطفال في الخصوصية والإعلانات.</li>
+      <li>لا نطلب حسابًا ولا بريدًا ولا رقم هاتف.</li>
+      <li>اسم اللاعب والتقدّم محفوظان على الجهاز فقط، ولا يصلان إلينا.</li>
+      <li>الإعلانات من Google AdMob، ومضبوطة للأطفال: غير مخصّصة وبتصنيف مناسب لكل الأعمار.</li>
+      <li>مساعدة «ابحث في النت» اختيارية، وتطلب موافقة ولي الأمر في أول مرة، وترسل إلى Google سؤال اللغز فقط.</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2>من نحن</h2>
+    <p>«المستكشف» لعبة ألغاز ومعلومات للعائلة ولكل الأعمار، ومناسبة للأطفال من ٦ سنوات فما فوق، بالعربية والإنجليزية و١٣ لغة أخرى. تشرح هذه الصفحة ما يحدث للمعلومات عند استخدام اللعبة على أندرويد و iOS.</p>
+  </section>
+
+  <section>
+    <h2>المعلومات المحفوظة على جهازك</h2>
+    <p>تحفظ اللعبة على الجهاز نفسه فقط ما يلزم لتعمل:</p>
+    <ul>
+      <li>الاسم المستعار الذي يختاره اللاعب، والشخصية المختارة.</li>
+      <li>أسماء اللاعبين التي تُكتب في «لعب جماعي».</li>
+      <li>التقدّم في المراحل، والنجوم، والجواهر، والمساعدات، والإنجازات، والمعلومات التي كشفها في الموسوعة، ومحتوى «كوخ المستكشف».</li>
+      <li>الإعدادات مثل اللغة والصوت والمؤقت ومستوى التحدّي، وما إذا وافق ولي الأمر على مساعدة البحث في الإنترنت.</li>
+    </ul>
+    <p>هذه المعلومات لا تُرسَل إلينا ولا إلى أي جهة أخرى، ولا نملك خوادم تجمعها.</p>
+  </section>
+
+  <section>
+    <h2>ما لا نجمعه</h2>
+    <ul>
+      <li>لا نجمع الاسم الحقيقي أو البريد أو رقم الهاتف أو العنوان.</li>
+      <li>لا نطلب الوصول إلى الكاميرا أو الميكروفون أو الصور أو جهات الاتصال أو الموقع.</li>
+      <li>لا نستخدم أدوات تحليل أو تتبّع خاصة بنا.</li>
+      <li>لا توجد محادثات أو تواصل بين اللاعبين. اللعب الجماعي يكون على الجهاز نفسه فقط.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>البحث في الإنترنت</h2>
+    <p>في اللعبة مساعدة اختيارية اسمها «ابحث في النت» يشتريها اللاعب بالجواهر. عند استخدامها:</p>
+    <ul>
+      <li>في أول مرة فقط، تظهر رسالة «لولي الأمر» فيها مسألة حساب يكتب الكبير ناتجها للموافقة. إذا لم يوافق لا يُفتح شيء ولا تُخصم المساعدة.</li>
+      <li>بعد الموافقة، يُفتح بحث Google داخل التطبيق عن نص سؤال اللغز الحالي فقط، مع تشغيل البحث الآمن.</li>
+      <li>لا نرسل إلى Google اسم اللاعب ولا تقدّمه ولا أي معلومة أخرى من اللعبة.</li>
+      <li>صفحة البحث تابعة لـ Google، ويتعامل Google مع البحث وفق <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">سياسة خصوصية Google</a>. ومن صفحة البحث يمكن الوصول إلى مواقع أخرى، لذلك جعلنا موافقة الكبار شرطًا.</li>
+    </ul>
+    <p>لإلغاء الموافقة استخدم «مسح التقدّم» في الإعدادات، فتعود الرسالة في المرة التالية.</p>
+  </section>
+
+  <section>
+    <h2>الإعلانات</h2>
+    <p>تعرض اللعبة إعلانات من خلال Google AdMob لتبقى مجانية. ولأن كثيرًا من لاعبيها أطفال، ضبطناها لتناسب الأطفال مهما كان عمر اللاعب:</p>
+    <ul>
+      <li>كل طلب إعلان معلَّم بأنه لمستخدمين دون سن الموافقة، فلا تُعرض إعلانات مخصّصة حسب الاهتمامات.</li>
+      <li>أقصى تصنيف لمحتوى الإعلانات هو المناسب لكل الأعمار.</li>
+      <li>في أندرويد أزلنا صلاحية «معرّف الإعلانات»، وفي iOS لا تطلب اللعبة إذن التتبّع.</li>
+      <li>لا تظهر إعلانات أثناء حل الألغاز. وإعلانات الجواهر اختيارية تمامًا، يشاهدها اللاعب فقط إذا اختار ذلك.</li>
+    </ul>
+    <p>لكي تعرض Google الإعلان وتمنع الاحتيال، قد تجمع معلومات تقنية عن الجهاز، مثل نوع الجهاز ونظام التشغيل وعنوان IP والتفاعل مع الإعلان. تتعامل Google مع هذه المعلومات وفق <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">سياسة خصوصية Google</a>، ويمكنك معرفة المزيد في صفحة <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">كيف تستخدم Google المعلومات من التطبيقات</a>.</p>
+  </section>
+
+  <section>
+    <h2>الموافقة في بعض الدول</h2>
+    <p>في الدول التي يشترط قانونها الموافقة، مثل دول الاتحاد الأوروبي والمملكة المتحدة، تظهر رسالة موافقة من Google عند أول تشغيل. ويمكن تغيير الاختيار لاحقًا من «الإعدادات» ثم «الخصوصية» ثم «إدارة الموافقة والخصوصية».</p>
+  </section>
+
+  <section>
+    <h2>حذف البيانات</h2>
+    <p>لحذف كل ما حفظته اللعبة على الجهاز، استخدم «مسح التقدّم» في آخر صفحة الإعدادات، أو احذف التطبيق من الجهاز.</p>
+  </section>
+
+  <section>
+    <h2>للآباء والأمهات</h2>
+    <p>اللعبة للعائلة كلها ومناسبة للأطفال. ولأن بعض لاعبيها أطفال، نعامل كل اللاعبين بالحماية نفسها: لا نطلب أي معلومات شخصية، والإعلانات غير مخصّصة، والبحث في الإنترنت بموافقة ولي الأمر. إذا كان لديك سؤال عن خصوصية طفلك أو رغبت في طلب ما، راسلنا وسنرد عليك.</p>
+  </section>
+
+  <section>
+    <h2>التغييرات على هذه السياسة</h2>
+    <p>إذا غيّرنا هذه السياسة سننشر النسخة الجديدة في هذه الصفحة ونحدّث تاريخ «آخر تحديث» أعلاها.</p>
+  </section>
+
+  <section>
+    <h2>التواصل</h2>
+    <div class="contact">
+      <span>البريد:</span>
+      <a class="email" href="mailto:ahmed.bader.pr@gmail.com">ahmed.bader.pr@gmail.com</a>
+    </div>
+  </section>
+
+  <div class="en" lang="en">
+    <h1>Privacy Policy — The Explorer</h1>
+    <p>Last updated: November 18, 2026</p>
+
+    <section>
+      <h2>Summary</h2>
+      <p>The Explorer (المستكشف) is a quiz and facts game for the whole family and all ages, suitable for children aged 6 and up, in Arabic, English and 13 other languages. Because some players are children, every player gets the same child-level privacy and ad settings. It requires no account and does not ask for a name, email or phone number. The player's nickname and progress are stored only on the device and are never sent to us.</p>
+    </section>
+
+    <section>
+      <h2>Information stored on the device</h2>
+      <p>The game stores, on the device only: the nickname and avatar chosen in the game; the player names typed in group play; progress (stages, stars, gems, helpers, achievements, facts found in the encyclopedia and the Explorer's Hut); settings such as language, sound, timer and difficulty; and whether a grown-up has allowed the web search helper. We operate no servers and receive none of this data.</p>
+    </section>
+
+    <section>
+      <h2>Information we do not collect</h2>
+      <p>We do not collect real names, emails, phone numbers or addresses. The game does not access the camera, microphone, photos, contacts or location, uses no analytics or tracking tools of our own, and has no chat between players. Group play happens on one device only.</p>
+    </section>
+
+    <section>
+      <h2>Web search</h2>
+      <p>The game has an optional "Search the web" helper that players buy with gems. The first time it is used, a "For a grown-up" message asks an adult to type the answer to a sum; if it is not answered, nothing opens and the helper is not used up. Once allowed, it opens a Google search inside the app for the text of the current riddle's question only, with SafeSearch on. We send Google no player name, progress or other game data. The search page belongs to Google and is handled under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>; because other websites can be reached from it, a grown-up's approval is required. To withdraw the approval, use "Clear progress" in Settings, and the message will appear again.</p>
+    </section>
+
+    <section>
+      <h2>Advertising</h2>
+      <p>The game shows ads through Google AdMob. Because many players are children, ads are set up for children whatever the player's age: every ad request is tagged for users under the age of consent, so ads are non-personalized, and the maximum ad content rating is set to general audiences. On Android the advertising ID permission is removed; on iOS the game does not request tracking permission. No ads appear while solving puzzles; rewarded ads for gems are entirely optional and only play when the player chooses to watch one. To serve ads and prevent fraud, Google may collect technical device information such as device type, operating system, IP address and ad interactions, as described in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from apps</a>.</p>
+    </section>
+
+    <section>
+      <h2>Consent</h2>
+      <p>Where the law requires consent (for example in the EEA and UK), Google's consent message appears on first launch, and the choice can be changed later under Settings → Privacy → Manage consent and privacy.</p>
+    </section>
+
+    <section>
+      <h2>Deleting data</h2>
+      <p>Use "Clear progress" at the bottom of the game's Settings, or uninstall the app, to delete everything the game stored on the device.</p>
+    </section>
+
+    <section>
+      <h2>Changes and contact</h2>
+      <p>If this policy changes, the new version will be posted on this page with an updated date. Questions from parents or anyone else: <span class="email">ahmed.bader.pr@gmail.com</span></p>
+    </section>
+  </div>
+</main>
+</body>
+</html>
